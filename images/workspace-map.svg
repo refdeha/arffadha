@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="900" height="520" viewBox="0 0 900 520" role="img" aria-labelledby="title desc">
+<title id="title">Interactive creative workspace map</title><desc id="desc">Click the panels to visit the project and photo sections.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#303b34"/><stop offset="1" stop-color="#222b25"/></linearGradient>
+ <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#b0c2a4"/><stop offset="1" stop-color="#e09a7d"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#536354" stroke-width="1" opacity=".22"/></pattern>
+ <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="18"/></filter>
+</defs>
+<rect width="900" height="520" fill="url(#bg)"/><rect width="900" height="520" fill="url(#grid)"/>
+<circle cx="756.0" cy="88.4" r="93.6" fill="#e09a7d" opacity=".12" filter="url(#soft)"/>
+
+<text x="38" y="42" fill="#b0c2a4" font-family="Arial,sans-serif" font-weight="700" letter-spacing="4" font-size="15">CLICKABLE CREATIVE WORKSPACE</text>
+<g stroke="#536354" stroke-width="2">
+ <rect x="34" y="64" width="286" height="244" rx="18" fill="#303b34"/>
+ <rect x="326" y="64" width="250" height="244" rx="18" fill="#303b34"/>
+ <rect x="582" y="64" width="284" height="244" rx="18" fill="#303b34"/>
+ <rect x="34" y="318" width="396" height="166" rx="18" fill="#303b34"/>
+ <rect x="440" y="318" width="426" height="166" rx="18" fill="#303b34"/>
+</g>
+<!-- Laptop / website zone -->
+<g transform="translate(177 174) scale(.58)"><g transform="translate(0 0) scale(1)" stroke="#b0c2a4" stroke-width="7" stroke-linejoin="round" fill="none">
+      <rect x="-145" y="-105" width="290" height="190" rx="16" fill="#303b34"/>
+      <path d="M-118-76H118V49H-118Z" fill="#e09a7d" fill-opacity=".12" stroke="#536354"/>
+      <path d="M-180 105H180L142 133H-142Z" fill="#b0c2a4" fill-opacity=".17"/>
+      <path d="M-90-34H-15M-90-5H78M-90 24H45" stroke="#e09a7d" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="87" cy="-49" r="15" fill="#b0c2a4" fill-opacity=".5" stroke="none"/>
+    </g></g>
+<text x="177" y="284" font-family="Arial,sans-serif" text-anchor="middle" font-size="16" fill="#f1f0e8" font-weight="700">WEBSITE PROJECT</text>
+<!-- Design / visual zone -->
+<g transform="translate(451 169) scale(.47)"><g transform="translate(0 0) scale(1)" stroke="#b0c2a4" stroke-width="9" stroke-linejoin="round" fill="none">
+      <path d="M-40-120V65Q-40 122-98 122Q-145 122-145 78Q-145 35-85 35Q-63 35-40 47" fill="#e09a7d" fill-opacity=".15"/>
+      <path d="M-40-120L105-150V25"/><path d="M105 25Q105 83 50 83Q4 83 4 43Q4 2 65 2Q86 2 105 13" fill="#b0c2a4" fill-opacity=".18"/>
+      <path d="M-40-120L105-150" stroke="#e09a7d" stroke-width="18"/>
+    </g></g>
+<text x="451" y="284" font-family="Arial,sans-serif" text-anchor="middle" font-size="16" fill="#f1f0e8" font-weight="700">GRAPHIC DESIGN</text>
+<!-- Content zone -->
+<g transform="translate(724 169) scale(.47)"><g transform="translate(0 0) scale(1)" stroke="#b0c2a4" stroke-width="8" stroke-linejoin="round" fill="#303b34">
+      <path d="M-155-65H-85L-55-103H55L85-65H155V105H-155Z"/>
+      <circle cx="0" cy="18" r="65" fill="#e09a7d" fill-opacity=".2"/><circle cx="0" cy="18" r="35" fill="none"/>
+      <circle cx="110" cy="-30" r="11" fill="#b0c2a4" stroke="none"/>
+    </g></g>
+<text x="724" y="284" font-family="Arial,sans-serif" text-anchor="middle" font-size="16" fill="#f1f0e8" font-weight="700">DIGITAL CONTENT</text>
+<!-- Photo wall cards -->
+<g transform="translate(105 350)"><rect width="100" height="92" rx="9" fill="#e09a7d" opacity=".22" stroke="#e09a7d"/><circle cx="50" cy="37" r="19" fill="none" stroke="#b0c2a4" stroke-width="4"/><path d="M17 78L43 53L60 68L75 54L91 78" fill="none" stroke="#b0c2a4" stroke-width="4"/></g>
+<g transform="translate(230 350)"><rect width="100" height="92" rx="9" fill="#b0c2a4" opacity=".15" stroke="#b0c2a4"/><path d="M20 72L46 27L62 52L76 41L90 72Z" fill="#b0c2a4" opacity=".55"/></g>
+<text x="230" y="469" font-family="Arial,sans-serif" font-size="14" fill="#f1f0e8" text-anchor="middle">PHOTO WALL · 01</text>
+<g transform="translate(540 350)"><rect width="100" height="92" rx="9" fill="#e09a7d" opacity=".22" stroke="#e09a7d"/><circle cx="50" cy="44" r="31" fill="none" stroke="#b0c2a4" stroke-width="4"/><path d="M35 44H65M50 29V59" stroke="#b0c2a4" stroke-width="4"/></g>
+<g transform="translate(670 350)"><rect width="100" height="92" rx="9" fill="#b0c2a4" opacity=".15" stroke="#b0c2a4"/><path d="M16 65Q50 2 84 65" fill="none" stroke="#b0c2a4" stroke-width="6"/></g>
+<text x="652" y="469" font-family="Arial,sans-serif" font-size="14" fill="#f1f0e8" text-anchor="middle">PHOTO WALL · 04</text>
+<text x="858" y="506" text-anchor="end" fill="#b7c2b5" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">SELECT A PANEL</text>
+
+</svg>
